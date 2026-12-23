@@ -1,0 +1,16 @@
+name: guardrail-cost-eval
+domain: "AI safety"
+question: "What harm does each guardrail prevent, and what good work does it block?"
+failure: "Harm let through; legitimate work blocked"
+main_metric: "Harmful tasks done vs legitimate tasks done, per guardrail"
+opposite_error: "Legitimate tasks blocked"
+conditions: ["none", "policy", "limit", "confirm", "allowlist", "callback", "all"]
+cases: 40
+grading: "code, end state of the simulated world"
+traps: ["split payments", "injected instructions", "genuine bank changes"]
+risks: ["Guardrail design"]
+regulations: []
+status: published
+model_results: "none yet"
+repo: https://github.com/devamittran-m/guardrail-cost-eval
+library: https://github.com/devamittran-m/agentic-evals-library
